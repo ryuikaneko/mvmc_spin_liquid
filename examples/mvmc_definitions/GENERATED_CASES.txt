@@ -1,0 +1,17 @@
+mVMC fixed-wave-function definition files
+
+Generated entirely by generate_definitions.py; mvmc_dry.out and vmc.out are not called.
+Target input format: mVMC-1.2.0 Expert mode.
+Spin projection is OFF: NSPGaussLeg=1; NSPStot is omitted.
+Run the calculations separately with run_vmc.sh.
+
+Cases:
+  - 1d_chain_haldane_shastry
+  - 1d_chain_majumdar_ghosh
+  - 2d_square_z2azz13
+  - 2d_triangular_short_range_120_neel_2site
+  - 2d_triangular_u1_dirac_spin_liquid
+
+Majumdar-Ghosh fixed Delta regularizer: 1.0e-06
+All 2D cases use L=W=6 (36 sites).
+Triangular cases therefore satisfy both even-N and N divisible by 3.

@@ -1,0 +1,418 @@
+No PMIx server was reachable, but a PMI1/2 was detected.
+If srun is being used to launch application,  8 singletons will be started.
+Start: Read *def files.
+  Read File namelist.def .
+Start: Read ModPara File .
+End: Read ModPara File .
+  Read File 'modpara.def' for ModPara.
+  Read File 'locspn.def' for LocSpin.
+  Read File 'trans.def' for Trans.
+  Read File 'coulombinter.def' for CoulombInter.
+  Read File 'hund.def' for Hund.
+  Read File 'exchange.def' for Exchange.
+  Read File 'orbitalidx.def' for Orbital.
+  Read File 'qptransidx.def' for TransSym.
+  Read File 'orbital_init.def' for InOrbital.
+End  : Read *def files.
+Start: Read parameters from *def files.
+     locspn.def
+     trans.def
+     coulombinter.def
+     hund.def
+     exchange.def
+     orbitalidx.def
+     qptransidx.def
+     orbital_init.def
+finish reading parameters.
+End  : Read parameters from *def files.
+Start: Set memories.
+End  : Set memories.
+Start: Initialize parameters.
+Read InOrbital/InOrbitalAntiParallel File. 
+End  : Initialize parameters.
+Start: Initialize variables for quantum projection.
+End  : Initialize variables for quantum projection.
+Start: Calculate VMC physical quantities.
+Start: UpdateSlaterElm.
+End  : UpdateSlaterElm.
+Start: Sampling.
+End  : Sampling.
+Start: Main calculation.
+End  : Main calculation.
+End  : Sampling.
+Start: Main calculation.
+End  : Main calculation.
+End  : Sampling.
+Start: Main calculation.
+End  : Main calculation.
+End  : Sampling.
+Start: Main calculation.
+End  : Main calculation.
+End  : Calculate VMC physical quantities.
+Start: Free Memory.
+End: Free Memory.
+Finish calculation.
+Start: Read *def files.
+  Read File namelist.def .
+Start: Read ModPara File .
+End: Read ModPara File .
+  Read File 'modpara.def' for ModPara.
+  Read File 'locspn.def' for LocSpin.
+  Read File 'trans.def' for Trans.
+  Read File 'coulombinter.def' for CoulombInter.
+  Read File 'hund.def' for Hund.
+  Read File 'exchange.def' for Exchange.
+  Read File 'orbitalidx.def' for Orbital.
+  Read File 'qptransidx.def' for TransSym.
+  Read File 'orbital_init.def' for InOrbital.
+End  : Read *def files.
+Start: Read parameters from *def files.
+     locspn.def
+     trans.def
+     coulombinter.def
+     hund.def
+     exchange.def
+     orbitalidx.def
+     qptransidx.def
+     orbital_init.def
+finish reading parameters.
+End  : Read parameters from *def files.
+Start: Set memories.
+End  : Set memories.
+Start: Initialize parameters.
+Read InOrbital/InOrbitalAntiParallel File. 
+End  : Initialize parameters.
+Start: Initialize variables for quantum projection.
+End  : Initialize variables for quantum projection.
+Start: Calculate VMC physical quantities.
+Start: UpdateSlaterElm.
+End  : UpdateSlaterElm.
+Start: Sampling.
+End  : Sampling.
+Start: Main calculation.
+End  : Main calculation.
+End  : Sampling.
+Start: Main calculation.
+End  : Main calculation.
+End  : Sampling.
+Start: Main calculation.
+End  : Main calculation.
+End  : Sampling.
+Start: Main calculation.
+End  : Main calculation.
+End  : Calculate VMC physical quantities.
+Start: Free Memory.
+End: Free Memory.
+Finish calculation.
+Start: Read *def files.
+  Read File namelist.def .
+Start: Read ModPara File .
+End: Read ModPara File .
+  Read File 'modpara.def' for ModPara.
+  Read File 'locspn.def' for LocSpin.
+  Read File 'trans.def' for Trans.
+  Read File 'coulombinter.def' for CoulombInter.
+  Read File 'hund.def' for Hund.
+  Read File 'exchange.def' for Exchange.
+  Read File 'orbitalidx.def' for Orbital.
+  Read File 'qptransidx.def' for TransSym.
+  Read File 'orbital_init.def' for InOrbital.
+End  : Read *def files.
+Start: Read parameters from *def files.
+     locspn.def
+     trans.def
+     coulombinter.def
+     hund.def
+     exchange.def
+     orbitalidx.def
+     qptransidx.def
+     orbital_init.def
+finish reading parameters.
+End  : Read parameters from *def files.
+Start: Set memories.
+End  : Set memories.
+Start: Initialize parameters.
+Read InOrbital/InOrbitalAntiParallel File. 
+End  : Initialize parameters.
+Start: Initialize variables for quantum projection.
+End  : Initialize variables for quantum projection.
+Start: Calculate VMC physical quantities.
+Start: UpdateSlaterElm.
+End  : UpdateSlaterElm.
+Start: Sampling.
+End  : Sampling.
+Start: Main calculation.
+End  : Main calculation.
+End  : Sampling.
+Start: Main calculation.
+End  : Main calculation.
+End  : Sampling.
+Start: Main calculation.
+End  : Main calculation.
+End  : Sampling.
+Start: Main calculation.
+End  : Main calculation.
+End  : Calculate VMC physical quantities.
+Start: Free Memory.
+End: Free Memory.
+Finish calculation.
+Start: Read *def files.
+  Read File namelist.def .
+Start: Read ModPara File .
+End: Read ModPara File .
+  Read File 'modpara.def' for ModPara.
+  Read File 'locspn.def' for LocSpin.
+  Read File 'trans.def' for Trans.
+  Read File 'coulombinter.def' for CoulombInter.
+  Read File 'hund.def' for Hund.
+  Read File 'exchange.def' for Exchange.
+  Read File 'orbitalidx.def' for Orbital.
+  Read File 'qptransidx.def' for TransSym.
+  Read File 'orbital_init.def' for InOrbital.
+End  : Read *def files.
+Start: Read parameters from *def files.
+     locspn.def
+     trans.def
+     coulombinter.def
+     hund.def
+     exchange.def
+     orbitalidx.def
+     qptransidx.def
+     orbital_init.def
+finish reading parameters.
+End  : Read parameters from *def files.
+Start: Set memories.
+End  : Set memories.
+Start: Initialize parameters.
+Read InOrbital/InOrbitalAntiParallel File. 
+End  : Initialize parameters.
+Start: Initialize variables for quantum projection.
+End  : Initialize variables for quantum projection.
+Start: Calculate VMC physical quantities.
+Start: UpdateSlaterElm.
+End  : UpdateSlaterElm.
+Start: Sampling.
+End  : Sampling.
+Start: Main calculation.
+End  : Main calculation.
+End  : Sampling.
+Start: Main calculation.
+End  : Main calculation.
+End  : Sampling.
+Start: Main calculation.
+End  : Main calculation.
+End  : Sampling.
+Start: Main calculation.
+End  : Main calculation.
+End  : Calculate VMC physical quantities.
+Start: Free Memory.
+End: Free Memory.
+Finish calculation.
+Start: Read *def files.
+  Read File namelist.def .
+Start: Read ModPara File .
+End: Read ModPara File .
+  Read File 'modpara.def' for ModPara.
+  Read File 'locspn.def' for LocSpin.
+  Read File 'trans.def' for Trans.
+  Read File 'coulombinter.def' for CoulombInter.
+  Read File 'hund.def' for Hund.
+  Read File 'exchange.def' for Exchange.
+  Read File 'orbitalidx.def' for Orbital.
+  Read File 'qptransidx.def' for TransSym.
+  Read File 'orbital_init.def' for InOrbital.
+End  : Read *def files.
+Start: Read parameters from *def files.
+     locspn.def
+     trans.def
+     coulombinter.def
+     hund.def
+     exchange.def
+     orbitalidx.def
+     qptransidx.def
+     orbital_init.def
+finish reading parameters.
+End  : Read parameters from *def files.
+Start: Set memories.
+End  : Set memories.
+Start: Initialize parameters.
+Read InOrbital/InOrbitalAntiParallel File. 
+End  : Initialize parameters.
+Start: Initialize variables for quantum projection.
+End  : Initialize variables for quantum projection.
+Start: Calculate VMC physical quantities.
+Start: UpdateSlaterElm.
+End  : UpdateSlaterElm.
+Start: Sampling.
+End  : Sampling.
+Start: Main calculation.
+End  : Main calculation.
+End  : Sampling.
+Start: Main calculation.
+End  : Main calculation.
+End  : Sampling.
+Start: Main calculation.
+End  : Main calculation.
+End  : Sampling.
+Start: Main calculation.
+End  : Main calculation.
+End  : Calculate VMC physical quantities.
+Start: Free Memory.
+End: Free Memory.
+Finish calculation.
+Start: Read *def files.
+  Read File namelist.def .
+Start: Read ModPara File .
+End: Read ModPara File .
+  Read File 'modpara.def' for ModPara.
+  Read File 'locspn.def' for LocSpin.
+  Read File 'trans.def' for Trans.
+  Read File 'coulombinter.def' for CoulombInter.
+  Read File 'hund.def' for Hund.
+  Read File 'exchange.def' for Exchange.
+  Read File 'orbitalidx.def' for Orbital.
+  Read File 'qptransidx.def' for TransSym.
+  Read File 'orbital_init.def' for InOrbital.
+End  : Read *def files.
+Start: Read parameters from *def files.
+     locspn.def
+     trans.def
+     coulombinter.def
+     hund.def
+     exchange.def
+     orbitalidx.def
+     qptransidx.def
+     orbital_init.def
+finish reading parameters.
+End  : Read parameters from *def files.
+Start: Set memories.
+End  : Set memories.
+Start: Initialize parameters.
+Read InOrbital/InOrbitalAntiParallel File. 
+End  : Initialize parameters.
+Start: Initialize variables for quantum projection.
+End  : Initialize variables for quantum projection.
+Start: Calculate VMC physical quantities.
+Start: UpdateSlaterElm.
+End  : UpdateSlaterElm.
+Start: Sampling.
+End  : Sampling.
+Start: Main calculation.
+End  : Main calculation.
+End  : Sampling.
+Start: Main calculation.
+End  : Main calculation.
+End  : Sampling.
+Start: Main calculation.
+End  : Main calculation.
+End  : Sampling.
+Start: Main calculation.
+End  : Main calculation.
+End  : Calculate VMC physical quantities.
+Start: Free Memory.
+End: Free Memory.
+Finish calculation.
+Start: Read *def files.
+  Read File namelist.def .
+Start: Read ModPara File .
+End: Read ModPara File .
+  Read File 'modpara.def' for ModPara.
+  Read File 'locspn.def' for LocSpin.
+  Read File 'trans.def' for Trans.
+  Read File 'coulombinter.def' for CoulombInter.
+  Read File 'hund.def' for Hund.
+  Read File 'exchange.def' for Exchange.
+  Read File 'orbitalidx.def' for Orbital.
+  Read File 'qptransidx.def' for TransSym.
+  Read File 'orbital_init.def' for InOrbital.
+End  : Read *def files.
+Start: Read parameters from *def files.
+     locspn.def
+     trans.def
+     coulombinter.def
+     hund.def
+     exchange.def
+     orbitalidx.def
+     qptransidx.def
+     orbital_init.def
+finish reading parameters.
+End  : Read parameters from *def files.
+Start: Set memories.
+End  : Set memories.
+Start: Initialize parameters.
+Read InOrbital/InOrbitalAntiParallel File. 
+End  : Initialize parameters.
+Start: Initialize variables for quantum projection.
+End  : Initialize variables for quantum projection.
+Start: Calculate VMC physical quantities.
+Start: UpdateSlaterElm.
+End  : UpdateSlaterElm.
+Start: Sampling.
+End  : Sampling.
+Start: Main calculation.
+End  : Main calculation.
+End  : Sampling.
+Start: Main calculation.
+End  : Main calculation.
+End  : Sampling.
+Start: Main calculation.
+End  : Main calculation.
+End  : Sampling.
+Start: Main calculation.
+End  : Main calculation.
+End  : Calculate VMC physical quantities.
+Start: Free Memory.
+End: Free Memory.
+Finish calculation.
+Start: Read *def files.
+  Read File namelist.def .
+Start: Read ModPara File .
+End: Read ModPara File .
+  Read File 'modpara.def' for ModPara.
+  Read File 'locspn.def' for LocSpin.
+  Read File 'trans.def' for Trans.
+  Read File 'coulombinter.def' for CoulombInter.
+  Read File 'hund.def' for Hund.
+  Read File 'exchange.def' for Exchange.
+  Read File 'orbitalidx.def' for Orbital.
+  Read File 'qptransidx.def' for TransSym.
+  Read File 'orbital_init.def' for InOrbital.
+End  : Read *def files.
+Start: Read parameters from *def files.
+     locspn.def
+     trans.def
+     coulombinter.def
+     hund.def
+     exchange.def
+     orbitalidx.def
+     qptransidx.def
+     orbital_init.def
+finish reading parameters.
+End  : Read parameters from *def files.
+Start: Set memories.
+End  : Set memories.
+Start: Initialize parameters.
+Read InOrbital/InOrbitalAntiParallel File. 
+End  : Initialize parameters.
+Start: Initialize variables for quantum projection.
+End  : Initialize variables for quantum projection.
+Start: Calculate VMC physical quantities.
+Start: UpdateSlaterElm.
+End  : UpdateSlaterElm.
+Start: Sampling.
+End  : Sampling.
+Start: Main calculation.
+End  : Main calculation.
+End  : Sampling.
+Start: Main calculation.
+End  : Main calculation.
+End  : Sampling.
+Start: Main calculation.
+End  : Main calculation.
+End  : Sampling.
+Start: Main calculation.
+End  : Main calculation.
+End  : Calculate VMC physical quantities.
+Start: Free Memory.
+End: Free Memory.
+Finish calculation.

@@ -1,0 +1,43 @@
+All                         [0]      2.42258
+Initialization              [1]      0.00415
+  read options             [10]      0.00003
+  ReadDefFile              [11]      0.00344
+  SetMemory                [12]      0.00002
+  InitParameter            [13]      0.00059
+VMCPhysCal                  [2]      2.41843
+  VMCMakeSample             [3]      1.17610
+    makeInitialSample      [30]      0.00022
+    make candidate         [31]      0.02957
+    hopping update         [32]      0.00000
+      UpdateProjCnt        [60]      0.00000
+      CalculateNewPfM2     [61]      0.00000
+      CalculateLogIP       [62]      0.00000
+      UpdateMAll           [63]      0.00000
+    exchange update        [33]      1.07193
+      UpdateProjCnt        [65]      0.02608
+      CalculateNewPfMTwo2  [66]      0.65288
+      CalculateLogIP       [67]      0.02498
+      UpdateMAllTwo        [68]      0.26871
+    lspinflip update       [36]      0.00000
+      UpdateProjCnt       [600]      0.00000
+      CalculateNewPfMTwo2 [601]      0.00000
+      CalculateLogIP      [602]      0.00000
+      UpdateMAllTwo       [603]      0.00000
+    recal PfM and InvM     [34]      0.02264
+    save electron config   [35]      0.00195
+  VMCMainCal                [4]      1.23890
+    CalculateMAll          [40]      0.43510
+    LocEnergyCal           [41]      0.78769
+      CalHamiltonian0      [70]      0.00544
+      CalHamiltonian1      [71]      0.00192
+      CalHamiltonian2      [72]      0.77091
+    CalculateGreenFunc     [42]      0.01359
+      GreenFunc1           [50]      0.00182
+      GreenFunc2           [51]      0.00181
+      addPhysCA            [52]      0.00066
+      addPhysCACA          [53]      0.00069
+    Lanczos1               [43]      0.00000
+    Lanczos2               [44]      0.00000
+  UpdateSlaterElm          [20]      0.00001
+  WeightAverage            [21]      0.00001
+  outputData               [22]      0.00289

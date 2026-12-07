@@ -1,0 +1,6 @@
+case	status	Nsite	valid_blocks	expected_blocks	energy_total_mean	energy_total_sem	energy_per_site_mean	energy_per_site_sem	relative_variance_mean	reference	reference_energy_per_site	delta_vs_reference_per_site	log_finished	warning_count	invalid_files
+1d_chain_haldane_shastry	OK	38	4	4	-15.6809833083098	0	-0.412657455481837	0	2.31171135225819e-15	exact finite-size	-0.412657455481835	-1.83186799063151e-15	yes	0	
+1d_chain_majumdar_ghosh	OK	36	4	4	-13.5	0	-0.375	0	0	exact	-0.375	0	yes	0	
+2d_square_z2azz13	OK	36	4	4	-17.7394403143149	0.0166969916788984	-0.492762230953191	0.000463805324413845	0.00315436140758782				yes	0	
+2d_triangular_short_range_120_neel_2site	OK	36	4	4	-18.9852674792162	0.0127197609185342	-0.527368541089339	0.000353326692181504	0.00533986014493889				yes	0	
+2d_triangular_u1_dirac_spin_liquid	OK	36	4	4	-18.0713972778045	0.00274659976262769	-0.501983257716792	7.62944378507693e-05	0.00278495973388332	literature 6x6 p=0	-0.501788	-0.000195257716792407	yes	0	
